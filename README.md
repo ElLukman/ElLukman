@@ -3,7 +3,7 @@
 I’m **Lukman Ahmad**, a first-semester Informatics Engineering student at Politeknik Negeri Bandung, currently enjoying a semester break and preparing for my second semester.  
 
 ### 🌱 I’m currently learning:  
-- **Programming Basics**: C, Python  
+- **Programming Basics**: C, C++, Java, HTML, CSS, Javascript, Python  
 - **Algorithm and Data Structures**  
 - **Introduction to Machine Learning**  
 - **Data Management**: Microsoft Excel and financial management systems  
