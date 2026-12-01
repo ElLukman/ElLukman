@@ -49,11 +49,6 @@ I am a fifth-semester Informatics Engineering (D4) student at Politeknik Negeri 
 - I won 1st place in the Wafifest national short film competition (2023).
 - I won 3rd place in the HAKORDIA West Java short film competition (2022).
 
-### Organizations
-
-- **HIMAKOM Polban:** Vice Head of the Communication and Information Division (2026/2027), previously a division member (2025/2026)
-- **GenBBM:** concept lead in the Creative Division (2025/2026), previously a division member (2024/2025)
-
 ### Open to collaborate on
 
 - Web, game, and UI/UX projects
