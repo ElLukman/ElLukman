@@ -25,6 +25,9 @@ I am a fifth-semester Informatics Engineering (D4) student at Politeknik Negeri 
 ### Selected projects
 
 - **SanitAction:** a 3D first-person educational game about waste sorting, built with Unity for KMIPN, where I served as technical lead and 3D artist
+- **Agrivy:** an urban gardening companion app designed for GEMASTIK XIX, with user research, user flows, and a high-fidelity Figma prototype
+- **Activa**: a team UI/UX project for the IT TODAY competition series held by IPB University, which won 3rd place
+- **Traventic**: a business model developed by a three-person team that I led, which reached the semifinal (top 12) of the Business Model Canvas competition held by UPI
 - **Vintage Archive:** a vintage and Y2K fashion e-commerce frontend with UX research, built with a collaborator using Next.js and Tailwind CSS
 - **Striker Finder:** a football recruitment analysis tool that scrapes player data and ranks strikers for Persib Bandung
 - **[Gen-BBM Website](https://github.com/ElLukman/website_gen_bbm):** a community website for events and information, built with Next.js, TypeScript, and Tailwind CSS
